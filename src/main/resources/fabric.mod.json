@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mc273361fix",
+	"version": "${version}",
+	"name": "MC-273361 Fix",
+	"description": "MC-273361 Fix for 1.21.1",
+	"authors": [
+		"Nord_Act"
+	],
+	"contact": {
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"nordmods.mc273361fix.Mc273361Fix"
+		]
+	},
+	"mixins": [
+		"mc273361fix.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21"
+	}
+}

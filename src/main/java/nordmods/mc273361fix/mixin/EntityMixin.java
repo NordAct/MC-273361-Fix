@@ -15,13 +15,12 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-import javax.annotation.Nullable;
 import java.util.Set;
 
 @Mixin(Entity.class)
 public abstract class EntityMixin {
     @Shadow
-    @Nullable
+
     public abstract MinecraftServer getServer();
 
     @Shadow
