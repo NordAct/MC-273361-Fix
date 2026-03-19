@@ -103,3 +103,9 @@ idea {
         downloadJavadoc = true
     }
 }
+
+jar{
+    from(".") {
+        include 'LICENSE'
+    }
+}
